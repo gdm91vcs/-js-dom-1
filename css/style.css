@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+}
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.light-img {
+    margin-left: 35px;
+}
+
+.btncss {
+    width: 85px;
+    padding: 3px;
+    border-radius: 5px;
+}
+
+.white {
+    background-color: white;
+}
+
+.black {
+    background-color: black;
+}
